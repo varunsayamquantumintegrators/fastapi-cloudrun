@@ -9,3 +9,7 @@ wheels/
 # Virtual environments
 .venv/
 .venv
+
+# Credentials and service-account keys
+key.json
+application_default_credentials.json
