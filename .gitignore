@@ -13,3 +13,4 @@ wheels/
 # Credentials and service-account keys
 key.json
 application_default_credentials.json
+fresh-key.json

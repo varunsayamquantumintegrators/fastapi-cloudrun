@@ -23,6 +23,11 @@ jobs:
       - name: Checkout source
         uses: actions/checkout@v4
 
+      - name: Debug secret format
+        run: |
+          echo '${{ secrets.GCP_SA_KEY }}' > temp.json
+          python -c "import json; json.load(open('temp.json')); print('VALID JSON')"
+      
       - name: Authenticate to GCP
         uses: google-github-actions/auth@v2
         with:
